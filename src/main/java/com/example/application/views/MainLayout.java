@@ -76,6 +76,7 @@ public class MainLayout extends AppLayout implements AfterNavigationObserver {
         Span appName = new Span("School management");
         appName.addClassNames(LumoUtility.FontWeight.SEMIBOLD, LumoUtility.FontSize.LARGE);
         Header header = new Header(appName);
+        header.addClassNames(LumoUtility.Padding.MEDIUM);
 
         Scroller scroller = new Scroller(createNavigation());
 
@@ -99,16 +100,26 @@ public class MainLayout extends AppLayout implements AfterNavigationObserver {
 
     private Footer createFooter() {
         Footer layout = new Footer();
+        layout.addClassNames(
+                LumoUtility.Display.FLEX,
+                LumoUtility.FlexDirection.COLUMN, // Käyttäjä ja copyright allekkain
+                LumoUtility.Padding.MEDIUM,
+                LumoUtility.Background.CONTRAST_5, // Erottuva taustaväri
+                LumoUtility.Border.TOP,
+                LumoUtility.BorderColor.CONTRAST_10
+        );
 
         Optional<User> maybeUser = authenticatedUser.get();
         if (maybeUser.isPresent()) {
             User user = maybeUser.get();
 
             Avatar avatar = new Avatar(user.getName());
-            DownloadHandler imageHandler = DownloadHandler
-                    .fromInputStream(event -> new DownloadResponse(new ByteArrayInputStream(user.getProfilePicture()),
-                            "profile-pic", "image/jpeg", -1));
-            avatar.setImageHandler(imageHandler);
+            if (user.getProfilePicture() != null) {
+                DownloadHandler imageHandler = DownloadHandler
+                        .fromInputStream(event -> new DownloadResponse(new ByteArrayInputStream(user.getProfilePicture()),
+                                "profile-pic", "image/jpeg", -1));
+                avatar.setImageHandler(imageHandler);
+            };
             avatar.setThemeName("xsmall");
             avatar.getElement().setAttribute("tabindex", "-1");
 
@@ -131,6 +142,22 @@ public class MainLayout extends AppLayout implements AfterNavigationObserver {
             Anchor loginLink = new Anchor("login", "Sign in");
             layout.add(loginLink);
         }
+
+        Div info = new Div();
+        // Asetetaan info-divi pystysuuntaiseksi (Column), jolloin tekstit menevät allekkain
+        info.addClassNames(
+                LumoUtility.Display.FLEX,
+                LumoUtility.FlexDirection.COLUMN,
+                LumoUtility.Margin.Top.SMALL,
+                LumoUtility.FontSize.XXSMALL,
+                LumoUtility.TextColor.SECONDARY
+        );
+
+        Span copyright = new Span("© 2026 Koulunhallinta Oy");
+        Span author = new Span("Tekijä: Kasperi Pöyhönen");
+
+        info.add(copyright, author);
+        layout.add(info);
 
         return layout;
     }
