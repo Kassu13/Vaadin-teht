@@ -1,6 +1,7 @@
 package com.example.application.views.login;
 
 import com.example.application.security.AuthenticatedUser;
+import com.example.application.views.MainLayout;
 import com.vaadin.flow.component.login.LoginI18n;
 import com.vaadin.flow.component.login.LoginOverlay;
 import com.vaadin.flow.router.BeforeEnterEvent;
@@ -12,8 +13,8 @@ import com.vaadin.flow.server.VaadinService;
 import com.vaadin.flow.server.auth.AnonymousAllowed;
 
 @AnonymousAllowed
-@PageTitle("Login")
-@Route(value = "login")
+@PageTitle("Kirjaudu sisään")
+@Route(value = "login", layout = MainLayout.class)
 public class LoginView extends LoginOverlay implements BeforeEnterObserver {
 
     private final AuthenticatedUser authenticatedUser;

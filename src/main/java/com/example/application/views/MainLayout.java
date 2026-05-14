@@ -60,7 +60,16 @@ public class MainLayout extends AppLayout implements AfterNavigationObserver {
         viewTitle = new H1();
         viewTitle.addClassNames(LumoUtility.FontSize.LARGE, LumoUtility.Margin.NONE);
 
-        addToNavbar(true, toggle, viewTitle);
+        // Headerin tyylittely (Vaatimus: Erottuva visuaalisesti)
+        Header header = new Header(toggle, viewTitle);
+        header.addClassNames(
+                LumoUtility.Display.FLEX,
+                LumoUtility.AlignItems.CENTER,
+                LumoUtility.Padding.Horizontal.MEDIUM,
+                LumoUtility.Background.CONTRAST_5
+        );
+
+        addToNavbar(true, toggle, viewTitle, header);
     }
 
     private void addDrawerContent() {
