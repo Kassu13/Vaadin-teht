@@ -1,7 +1,5 @@
 package com.example.application.data;
 
-//package com.example.koulu.data;
-
 import com.example.application.data.entity.Course;
 import com.example.application.data.entity.Office;
 import com.example.application.data.entity.Student;

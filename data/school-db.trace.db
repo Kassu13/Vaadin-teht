@@ -1,0 +1,210 @@
+2026-05-15 21:54:44.872912+03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_TEACHER" already exists; SQL statement:
+create global temporary table HTE_teacher(hireDate date, rn_ integer not null, version integer, id bigint, office_id bigint, email varchar(255), firstName varchar(255), lastName varchar(255), phoneNumber varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 21:54:44.878592+03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_COURSE" already exists; SQL statement:
+create global temporary table HTE_course(credits integer, rn_ integer not null, startDate date, version integer, id bigint, teacher_id bigint, description varchar(500), courseCode varchar(255), courseName varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 21:54:44.889661+03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_APPLICATION_USER" already exists; SQL statement:
+create global temporary table HTE_application_user(rn_ integer not null, version integer, id bigint, hashedPassword varchar(255), name varchar(255), username varchar(255), profilePicture blob, primary key (rn_)) transactional [42101-240]
+2026-05-15 21:54:44.890765+03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_OFFICE" already exists; SQL statement:
+create global temporary table HTE_office(floor integer, hasWindow boolean, rn_ integer not null, version integer, id bigint, squareMeters float(53), roomNumber varchar(10), buildingName varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 21:54:44.891807+03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_STUDENT" already exists; SQL statement:
+create global temporary table HTE_student(dateOfBirth date, enrollmentYear integer, rn_ integer not null, version integer, id bigint, firstName varchar(255), lastName varchar(255), studentEmail varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 21:58:24.755336+03:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_TEACHER" already exists; SQL statement:
+create global temporary table HTE_teacher(hireDate date, rn_ integer not null, version integer, id bigint, office_id bigint, email varchar(255), firstName varchar(255), lastName varchar(255), phoneNumber varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 21:58:24.756370+03:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_COURSE" already exists; SQL statement:
+create global temporary table HTE_course(credits integer, rn_ integer not null, startDate date, version integer, id bigint, teacher_id bigint, description varchar(500), courseCode varchar(255), courseName varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 21:58:24.757510+03:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_APPLICATION_USER" already exists; SQL statement:
+create global temporary table HTE_application_user(rn_ integer not null, version integer, id bigint, hashedPassword varchar(255), name varchar(255), username varchar(255), profilePicture blob, primary key (rn_)) transactional [42101-240]
+2026-05-15 21:58:24.758649+03:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_OFFICE" already exists; SQL statement:
+create global temporary table HTE_office(floor integer, hasWindow boolean, rn_ integer not null, version integer, id bigint, squareMeters float(53), roomNumber varchar(10), buildingName varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 21:58:24.759670+03:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_STUDENT" already exists; SQL statement:
+create global temporary table HTE_student(dateOfBirth date, enrollmentYear integer, rn_ integer not null, version integer, id bigint, firstName varchar(255), lastName varchar(255), studentEmail varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 21:58:34.056447+03:00 jdbc[33]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_TEACHER" already exists; SQL statement:
+create global temporary table HTE_teacher(hireDate date, rn_ integer not null, version integer, id bigint, office_id bigint, email varchar(255), firstName varchar(255), lastName varchar(255), phoneNumber varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 21:58:34.057700+03:00 jdbc[33]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_COURSE" already exists; SQL statement:
+create global temporary table HTE_course(credits integer, rn_ integer not null, startDate date, version integer, id bigint, teacher_id bigint, description varchar(500), courseCode varchar(255), courseName varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 21:58:34.058736+03:00 jdbc[33]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_APPLICATION_USER" already exists; SQL statement:
+create global temporary table HTE_application_user(rn_ integer not null, version integer, id bigint, hashedPassword varchar(255), name varchar(255), username varchar(255), profilePicture blob, primary key (rn_)) transactional [42101-240]
+2026-05-15 21:58:34.058736+03:00 jdbc[33]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_OFFICE" already exists; SQL statement:
+create global temporary table HTE_office(floor integer, hasWindow boolean, rn_ integer not null, version integer, id bigint, squareMeters float(53), roomNumber varchar(10), buildingName varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 21:58:34.059821+03:00 jdbc[33]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_STUDENT" already exists; SQL statement:
+create global temporary table HTE_student(dateOfBirth date, enrollmentYear integer, rn_ integer not null, version integer, id bigint, firstName varchar(255), lastName varchar(255), studentEmail varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 22:01:44.863010+03:00 jdbc[43]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_TEACHER" already exists; SQL statement:
+create global temporary table HTE_teacher(hireDate date, rn_ integer not null, version integer, id bigint, office_id bigint, email varchar(255), firstName varchar(255), lastName varchar(255), phoneNumber varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 22:01:44.864054+03:00 jdbc[43]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_COURSE" already exists; SQL statement:
+create global temporary table HTE_course(credits integer, rn_ integer not null, startDate date, version integer, id bigint, teacher_id bigint, description varchar(500), courseCode varchar(255), courseName varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 22:01:44.865092+03:00 jdbc[43]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_APPLICATION_USER" already exists; SQL statement:
+create global temporary table HTE_application_user(rn_ integer not null, version integer, id bigint, hashedPassword varchar(255), name varchar(255), username varchar(255), profilePicture blob, primary key (rn_)) transactional [42101-240]
+2026-05-15 22:01:44.866221+03:00 jdbc[43]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_OFFICE" already exists; SQL statement:
+create global temporary table HTE_office(floor integer, hasWindow boolean, rn_ integer not null, version integer, id bigint, squareMeters float(53), roomNumber varchar(10), buildingName varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 22:01:44.866221+03:00 jdbc[43]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_STUDENT" already exists; SQL statement:
+create global temporary table HTE_student(dateOfBirth date, enrollmentYear integer, rn_ integer not null, version integer, id bigint, firstName varchar(255), lastName varchar(255), studentEmail varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 22:11:33.138079+03:00 jdbc[53]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_TEACHER" already exists; SQL statement:
+create global temporary table HTE_teacher(hireDate date, rn_ integer not null, version integer, id bigint, office_id bigint, email varchar(255), firstName varchar(255), lastName varchar(255), phoneNumber varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 22:11:33.139095+03:00 jdbc[53]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_COURSE" already exists; SQL statement:
+create global temporary table HTE_course(credits integer, rn_ integer not null, startDate date, version integer, id bigint, teacher_id bigint, description varchar(500), courseCode varchar(255), courseName varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 22:11:33.140106+03:00 jdbc[53]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_APPLICATION_USER" already exists; SQL statement:
+create global temporary table HTE_application_user(rn_ integer not null, version integer, id bigint, hashedPassword varchar(255), name varchar(255), username varchar(255), profilePicture blob, primary key (rn_)) transactional [42101-240]
+2026-05-15 22:11:33.141110+03:00 jdbc[53]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_OFFICE" already exists; SQL statement:
+create global temporary table HTE_office(floor integer, hasWindow boolean, rn_ integer not null, version integer, id bigint, squareMeters float(53), roomNumber varchar(10), buildingName varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 22:11:33.142105+03:00 jdbc[53]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_STUDENT" already exists; SQL statement:
+create global temporary table HTE_student(dateOfBirth date, enrollmentYear integer, rn_ integer not null, version integer, id bigint, firstName varchar(255), lastName varchar(255), studentEmail varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 22:14:52.906629+03:00 jdbc[63]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_TEACHER" already exists; SQL statement:
+create global temporary table HTE_teacher(hireDate date, rn_ integer not null, version integer, id bigint, office_id bigint, email varchar(255), firstName varchar(255), lastName varchar(255), phoneNumber varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 22:14:52.907626+03:00 jdbc[63]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_COURSE" already exists; SQL statement:
+create global temporary table HTE_course(credits integer, rn_ integer not null, startDate date, version integer, id bigint, teacher_id bigint, description varchar(500), courseCode varchar(255), courseName varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 22:14:52.908737+03:00 jdbc[63]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_APPLICATION_USER" already exists; SQL statement:
+create global temporary table HTE_application_user(rn_ integer not null, version integer, id bigint, hashedPassword varchar(255), name varchar(255), username varchar(255), profilePicture blob, primary key (rn_)) transactional [42101-240]
+2026-05-15 22:14:52.910099+03:00 jdbc[63]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_OFFICE" already exists; SQL statement:
+create global temporary table HTE_office(floor integer, hasWindow boolean, rn_ integer not null, version integer, id bigint, squareMeters float(53), roomNumber varchar(10), buildingName varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 22:14:52.911420+03:00 jdbc[63]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_STUDENT" already exists; SQL statement:
+create global temporary table HTE_student(dateOfBirth date, enrollmentYear integer, rn_ integer not null, version integer, id bigint, firstName varchar(255), lastName varchar(255), studentEmail varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 23:04:49.959033+03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_TEACHER" already exists; SQL statement:
+create global temporary table HTE_teacher(hireDate date, rn_ integer not null, version integer, id bigint, office_id bigint, email varchar(255), firstName varchar(255), lastName varchar(255), phoneNumber varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 23:04:49.962462+03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_COURSE" already exists; SQL statement:
+create global temporary table HTE_course(credits integer, rn_ integer not null, startDate date, version integer, id bigint, teacher_id bigint, description varchar(500), courseCode varchar(255), courseName varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 23:04:49.962462+03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_APPLICATION_USER" already exists; SQL statement:
+create global temporary table HTE_application_user(rn_ integer not null, version integer, id bigint, hashedPassword varchar(255), name varchar(255), username varchar(255), profilePicture blob, primary key (rn_)) transactional [42101-240]
+2026-05-15 23:04:49.963473+03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_OFFICE" already exists; SQL statement:
+create global temporary table HTE_office(floor integer, hasWindow boolean, rn_ integer not null, version integer, id bigint, squareMeters float(53), roomNumber varchar(10), buildingName varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 23:04:49.964486+03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_STUDENT" already exists; SQL statement:
+create global temporary table HTE_student(dateOfBirth date, enrollmentYear integer, rn_ integer not null, version integer, id bigint, firstName varchar(255), lastName varchar(255), studentEmail varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 23:04:59.498085+03:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_TEACHER" already exists; SQL statement:
+create global temporary table HTE_teacher(hireDate date, rn_ integer not null, version integer, id bigint, office_id bigint, email varchar(255), firstName varchar(255), lastName varchar(255), phoneNumber varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 23:04:59.499082+03:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_COURSE" already exists; SQL statement:
+create global temporary table HTE_course(credits integer, rn_ integer not null, startDate date, version integer, id bigint, teacher_id bigint, description varchar(500), courseCode varchar(255), courseName varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 23:04:59.500078+03:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_APPLICATION_USER" already exists; SQL statement:
+create global temporary table HTE_application_user(rn_ integer not null, version integer, id bigint, hashedPassword varchar(255), name varchar(255), username varchar(255), profilePicture blob, primary key (rn_)) transactional [42101-240]
+2026-05-15 23:04:59.500078+03:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_OFFICE" already exists; SQL statement:
+create global temporary table HTE_office(floor integer, hasWindow boolean, rn_ integer not null, version integer, id bigint, squareMeters float(53), roomNumber varchar(10), buildingName varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 23:04:59.501097+03:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_STUDENT" already exists; SQL statement:
+create global temporary table HTE_student(dateOfBirth date, enrollmentYear integer, rn_ integer not null, version integer, id bigint, firstName varchar(255), lastName varchar(255), studentEmail varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 23:21:08.139121+03:00 jdbc[33]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_TEACHER" already exists; SQL statement:
+create global temporary table HTE_teacher(hireDate date, rn_ integer not null, version integer, id bigint, office_id bigint, email varchar(255), firstName varchar(255), lastName varchar(255), phoneNumber varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 23:21:08.140168+03:00 jdbc[33]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_COURSE" already exists; SQL statement:
+create global temporary table HTE_course(credits integer, rn_ integer not null, startDate date, version integer, id bigint, teacher_id bigint, description varchar(500), courseCode varchar(255), courseName varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 23:21:08.141507+03:00 jdbc[33]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_APPLICATION_USER" already exists; SQL statement:
+create global temporary table HTE_application_user(rn_ integer not null, version integer, id bigint, hashedPassword varchar(255), name varchar(255), username varchar(255), profilePicture blob, primary key (rn_)) transactional [42101-240]
+2026-05-15 23:21:08.142778+03:00 jdbc[33]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_OFFICE" already exists; SQL statement:
+create global temporary table HTE_office(floor integer, hasWindow boolean, rn_ integer not null, version integer, id bigint, squareMeters float(53), roomNumber varchar(10), buildingName varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 23:21:08.142778+03:00 jdbc[33]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_STUDENT" already exists; SQL statement:
+create global temporary table HTE_student(dateOfBirth date, enrollmentYear integer, rn_ integer not null, version integer, id bigint, firstName varchar(255), lastName varchar(255), studentEmail varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 23:21:17.312252+03:00 jdbc[43]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_TEACHER" already exists; SQL statement:
+create global temporary table HTE_teacher(hireDate date, rn_ integer not null, version integer, id bigint, office_id bigint, email varchar(255), firstName varchar(255), lastName varchar(255), phoneNumber varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 23:21:17.314415+03:00 jdbc[43]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_COURSE" already exists; SQL statement:
+create global temporary table HTE_course(credits integer, rn_ integer not null, startDate date, version integer, id bigint, teacher_id bigint, description varchar(500), courseCode varchar(255), courseName varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 23:21:17.315435+03:00 jdbc[43]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_APPLICATION_USER" already exists; SQL statement:
+create global temporary table HTE_application_user(rn_ integer not null, version integer, id bigint, hashedPassword varchar(255), name varchar(255), username varchar(255), profilePicture blob, primary key (rn_)) transactional [42101-240]
+2026-05-15 23:21:17.315435+03:00 jdbc[43]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_OFFICE" already exists; SQL statement:
+create global temporary table HTE_office(floor integer, hasWindow boolean, rn_ integer not null, version integer, id bigint, squareMeters float(53), roomNumber varchar(10), buildingName varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 23:21:17.317717+03:00 jdbc[43]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_STUDENT" already exists; SQL statement:
+create global temporary table HTE_student(dateOfBirth date, enrollmentYear integer, rn_ integer not null, version integer, id bigint, firstName varchar(255), lastName varchar(255), studentEmail varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 23:25:59.529731+03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_TEACHER" already exists; SQL statement:
+create global temporary table HTE_teacher(hireDate date, rn_ integer not null, version integer, id bigint, office_id bigint, email varchar(255), firstName varchar(255), lastName varchar(255), phoneNumber varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 23:25:59.534261+03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_COURSE" already exists; SQL statement:
+create global temporary table HTE_course(credits integer, rn_ integer not null, startDate date, version integer, id bigint, teacher_id bigint, description varchar(500), courseCode varchar(255), courseName varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 23:25:59.535498+03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_APPLICATION_USER" already exists; SQL statement:
+create global temporary table HTE_application_user(rn_ integer not null, version integer, id bigint, hashedPassword varchar(255), name varchar(255), username varchar(255), profilePicture blob, primary key (rn_)) transactional [42101-240]
+2026-05-15 23:25:59.535498+03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_OFFICE" already exists; SQL statement:
+create global temporary table HTE_office(floor integer, hasWindow boolean, rn_ integer not null, version integer, id bigint, squareMeters float(53), roomNumber varchar(10), buildingName varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 23:25:59.536735+03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_STUDENT" already exists; SQL statement:
+create global temporary table HTE_student(dateOfBirth date, enrollmentYear integer, rn_ integer not null, version integer, id bigint, firstName varchar(255), lastName varchar(255), studentEmail varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 23:26:49.323646+03:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_TEACHER" already exists; SQL statement:
+create global temporary table HTE_teacher(hireDate date, rn_ integer not null, version integer, id bigint, office_id bigint, email varchar(255), firstName varchar(255), lastName varchar(255), phoneNumber varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 23:26:49.324642+03:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_COURSE" already exists; SQL statement:
+create global temporary table HTE_course(credits integer, rn_ integer not null, startDate date, version integer, id bigint, teacher_id bigint, description varchar(500), courseCode varchar(255), courseName varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 23:26:49.325743+03:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_APPLICATION_USER" already exists; SQL statement:
+create global temporary table HTE_application_user(rn_ integer not null, version integer, id bigint, hashedPassword varchar(255), name varchar(255), username varchar(255), profilePicture blob, primary key (rn_)) transactional [42101-240]
+2026-05-15 23:26:49.325743+03:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_OFFICE" already exists; SQL statement:
+create global temporary table HTE_office(floor integer, hasWindow boolean, rn_ integer not null, version integer, id bigint, squareMeters float(53), roomNumber varchar(10), buildingName varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 23:26:49.326749+03:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_STUDENT" already exists; SQL statement:
+create global temporary table HTE_student(dateOfBirth date, enrollmentYear integer, rn_ integer not null, version integer, id bigint, firstName varchar(255), lastName varchar(255), studentEmail varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 23:27:18.068732+03:00 jdbc[33]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_TEACHER" already exists; SQL statement:
+create global temporary table HTE_teacher(hireDate date, rn_ integer not null, version integer, id bigint, office_id bigint, email varchar(255), firstName varchar(255), lastName varchar(255), phoneNumber varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 23:27:18.069956+03:00 jdbc[33]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_COURSE" already exists; SQL statement:
+create global temporary table HTE_course(credits integer, rn_ integer not null, startDate date, version integer, id bigint, teacher_id bigint, description varchar(500), courseCode varchar(255), courseName varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 23:27:18.071966+03:00 jdbc[33]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_APPLICATION_USER" already exists; SQL statement:
+create global temporary table HTE_application_user(rn_ integer not null, version integer, id bigint, hashedPassword varchar(255), name varchar(255), username varchar(255), profilePicture blob, primary key (rn_)) transactional [42101-240]
+2026-05-15 23:27:18.073152+03:00 jdbc[33]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_OFFICE" already exists; SQL statement:
+create global temporary table HTE_office(floor integer, hasWindow boolean, rn_ integer not null, version integer, id bigint, squareMeters float(53), roomNumber varchar(10), buildingName varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 23:27:18.075144+03:00 jdbc[33]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_STUDENT" already exists; SQL statement:
+create global temporary table HTE_student(dateOfBirth date, enrollmentYear integer, rn_ integer not null, version integer, id bigint, firstName varchar(255), lastName varchar(255), studentEmail varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 23:27:27.518950+03:00 jdbc[43]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_TEACHER" already exists; SQL statement:
+create global temporary table HTE_teacher(hireDate date, rn_ integer not null, version integer, id bigint, office_id bigint, email varchar(255), firstName varchar(255), lastName varchar(255), phoneNumber varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 23:27:27.520958+03:00 jdbc[43]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_COURSE" already exists; SQL statement:
+create global temporary table HTE_course(credits integer, rn_ integer not null, startDate date, version integer, id bigint, teacher_id bigint, description varchar(500), courseCode varchar(255), courseName varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 23:27:27.522144+03:00 jdbc[43]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_APPLICATION_USER" already exists; SQL statement:
+create global temporary table HTE_application_user(rn_ integer not null, version integer, id bigint, hashedPassword varchar(255), name varchar(255), username varchar(255), profilePicture blob, primary key (rn_)) transactional [42101-240]
+2026-05-15 23:27:27.523187+03:00 jdbc[43]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_OFFICE" already exists; SQL statement:
+create global temporary table HTE_office(floor integer, hasWindow boolean, rn_ integer not null, version integer, id bigint, squareMeters float(53), roomNumber varchar(10), buildingName varchar(255), primary key (rn_)) transactional [42101-240]
+2026-05-15 23:27:27.524428+03:00 jdbc[43]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "HTE_STUDENT" already exists; SQL statement:
+create global temporary table HTE_student(dateOfBirth date, enrollmentYear integer, rn_ integer not null, version integer, id bigint, firstName varchar(255), lastName varchar(255), studentEmail varchar(255), primary key (rn_)) transactional [42101-240]

@@ -2,6 +2,8 @@ package com.example.application.views.login;
 
 import com.example.application.security.AuthenticatedUser;
 import com.example.application.views.MainLayout;
+import com.vaadin.flow.component.UI;
+import com.vaadin.flow.component.button.Button;
 import com.vaadin.flow.component.login.LoginI18n;
 import com.vaadin.flow.component.login.LoginOverlay;
 import com.vaadin.flow.router.BeforeEnterEvent;
@@ -32,6 +34,13 @@ public class LoginView extends LoginOverlay implements BeforeEnterObserver {
 
         setForgotPasswordButtonVisible(false);
         setOpened(true);
+
+        // Luodaan rekisteröitymisnappi
+        Button registerButton = new Button("Luo uusi tili", e -> UI.getCurrent().navigate("register"));
+        registerButton.setThemeName("tertiary"); // Tyylitellään kevyemmäksi linkiksi
+
+        // Lisätään nappi overlayn footer-osaan
+        getFooter().add(registerButton);
     }
 
     @Override

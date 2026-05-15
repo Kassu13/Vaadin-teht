@@ -28,6 +28,10 @@ public class SecurityConfiguration {
         // Icons from the line-awesome addon
         http.authorizeHttpRequests(authorize -> authorize.requestMatchers("/line-awesome/**").permitAll());
 
+        http.exceptionHandling(exception -> exception
+                .accessDeniedPage("/access-denied")
+        );
+
         http.with(vaadin(), vaadin -> {
             vaadin.loginView(LoginView.class);
         });
